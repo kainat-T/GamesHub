@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameHub – Mini Games Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🎮</span>
+        <span class="logo-text">Game<span class="logo-accent">Hub</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#games">Games</a></li>
+        <li><a href="#categories">Categories</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ══════════════════════════════ -->
+  <div class="hero-wrapper">
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Your Arcade,<br />
+        <span class="hero-highlight">One Click Away</span>
+      </h1>
+      <p class="hero-sub">
+        20 hand-picked mini-games. No sign-up, no installs — just pure fun.
+      </p>
+      <a href="#games" class="btn-primary">Browse Games</a>
+    </div>
+  </section>
+  </div>
+
+  <!-- ═══════════════════════════════ STATS BAR ═════════════════════════ -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-number">20</span>
+      <span class="stat-label">Games</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">5</span>
+      <span class="stat-label">Categories</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">100%</span>
+      <span class="stat-label">Free</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-number">0</span>
+      <span class="stat-label">Downloads Needed</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════ CATEGORIES ════════════════════════ -->
+  <section class="section" id="categories">
+    <div class="section-inner">
+      <h2 class="section-title">Game Categories</h2>
+      <p class="section-sub">Find your kind of fun</p>
+      <div class="categories-grid">
+        <div class="category-chip">🧩 Puzzle</div>
+        <div class="category-chip">🧠 Strategy</div>
+        <div class="category-chip">🎴 Card</div>
+        <div class="category-chip">🕹️ Arcade</div>
+        <div class="category-chip">🎯 Classic</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ GAME CARDS ════════════════════════ -->
+  <section class="section games-section" id="games">
+    <div class="section-inner">
+      <h2 class="section-title">All Games</h2>
+      <p class="section-sub">Click any card to start playing</p>
+
+      <div class="games-grid">
+
+        <!-- 2048 -->
+        <a class="game-card" href="https://2048.now/" target="_blank" rel="noopener" aria-label="Play 2048">
+          <div class="card-icon">🔢</div>
+          <div class="card-body">
+            <span class="card-tag puzzle">Puzzle</span>
+            <h3 class="card-title">2048</h3>
+            <p class="card-desc">Slide the tiles and reach 2048!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Memory Match -->
+        <a class="game-card" href="https://memorymatching.com/" target="_blank" rel="noopener" aria-label="Play Memory Match">
+          <div class="card-icon">🧠</div>
+          <div class="card-body">
+            <span class="card-tag strategy">Strategy</span>
+            <h3 class="card-title">Memory Match</h3>
+            <p class="card-desc">Match the cards and test your memory!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Snake -->
+        <a class="game-card" href="https://ursy.games/snake/" target="_blank" rel="noopener" aria-label="Play Snake">
+          <div class="card-icon">🐍</div>
+          <div class="card-body">
+            <span class="card-tag arcade">Arcade</span>
+            <h3 class="card-title">Snake</h3>
+            <p class="card-desc">Grow your snake and avoid crashing!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Tic-Tac-Toe -->
+        <a class="game-card" href="https://playtictactoe.org/" target="_blank" rel="noopener" aria-label="Play Tic-Tac-Toe">
+          <div class="card-icon">❌</div>
+          <div class="card-body">
+            <span class="card-tag classic">Classic</span>
+            <h3 class="card-title">Tic-Tac-Toe</h3>
+            <p class="card-desc">Get three in a row to win!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Minesweeper -->
+        <a class="game-card" href="https://infinisweeper.hackatoa.com/" target="_blank" rel="noopener" aria-label="Play Minesweeper">
+          <div class="card-icon">💣</div>
+          <div class="card-body">
+            <span class="card-tag puzzle">Puzzle</span>
+            <h3 class="card-title">Minesweeper</h3>
+            <p class="card-desc">Clear the board without hitting a mine!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Connect Four -->
+        <a class="game-card" href="https://playfourinrow.com/" target="_blank" rel="noopener" aria-label="Play Connect Four">
+          <div class="card-icon">🟡</div>
+          <div class="card-body">
+            <span class="card-tag strategy">Strategy</span>
+            <h3 class="card-title">Connect Four</h3>
+            <p class="card-desc">Connect four pieces before your opponent!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- N-TRIS -->
+        <a class="game-card" href="https://cooperwilk.com/ntris.html" target="_blank" rel="noopener" aria-label="Play N-TRIS">
+          <div class="card-icon">🟦</div>
+          <div class="card-body">
+            <span class="card-tag arcade">Arcade</span>
+            <h3 class="card-title">N-TRIS</h3>
+            <p class="card-desc">Stack the blocks and clear the lines!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Lights Out -->
+        <a class="game-card" href="https://purelogicgames.com/minigames/lights-out/" target="_blank" rel="noopener" aria-label="Play Lights Out">
+          <div class="card-icon">💡</div>
+          <div class="card-body">
+            <span class="card-tag puzzle">Puzzle</span>
+            <h3 class="card-title">Lights Out</h3>
+            <p class="card-desc">Turn off all the lights to solve the puzzle!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Ricocheto -->
+        <a class="game-card" href="https://ricocheto.com/en" target="_blank" rel="noopener" aria-label="Play Ricocheto">
+          <div class="card-icon">🎯</div>
+          <div class="card-body">
+            <span class="card-tag strategy">Strategy</span>
+            <h3 class="card-title">Ricocheto</h3>
+            <p class="card-desc">Plan your moves and solve the puzzle!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Sudoku -->
+        <a class="game-card" href="https://domino33sudoku.com/play-sudoku-online" target="_blank" rel="noopener" aria-label="Play Sudoku">
+          <div class="card-icon">🔣</div>
+          <div class="card-body">
+            <span class="card-tag puzzle">Puzzle</span>
+            <h3 class="card-title">Sudoku</h3>
+            <p class="card-desc">Fill the grid and solve the number puzzle!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Solitaire -->
+        <a class="game-card" href="https://play.gameonfamily.com/solitaire/" target="_blank" rel="noopener" aria-label="Play Solitaire">
+          <div class="card-icon">🃏</div>
+          <div class="card-body">
+            <span class="card-tag card-game">Card</span>
+            <h3 class="card-title">Solitaire</h3>
+            <p class="card-desc">Arrange the cards and clear the deck!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Breakout -->
+        <a class="game-card" href="https://www.dropplay.games/en/breakout" target="_blank" rel="noopener" aria-label="Play Breakout">
+          <div class="card-icon">🧱</div>
+          <div class="card-body">
+            <span class="card-tag arcade">Arcade</span>
+            <h3 class="card-title">Breakout</h3>
+            <p class="card-desc">Break the blocks and keep the ball alive!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+
+        <!-- Pac-Man -->
+        <a class="game-card" href="https://www.google.com/fbx?fbx=pac_man" target="_blank" rel="noopener" aria-label="Play Pac-Man">
+          <div class="card-icon">👾</div>
+          <div class="card-body">
+            <span class="card-tag arcade">Arcade</span>
+            <h3 class="card-title">Pac-Man</h3>
+            <p class="card-desc">Eat the dots and dodge the ghosts!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Wordle -->
+        <a class="game-card" href="https://www.nytimes.com/games/wordle/index.html" target="_blank" rel="noopener" aria-label="Play Wordle">
+          <div class="card-icon">🔤</div>
+          <div class="card-body">
+            <span class="card-tag puzzle">Puzzle</span>
+            <h3 class="card-title">Wordle</h3>
+            <p class="card-desc">Guess the 5-letter word in 6 tries!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Chess -->
+        <a class="game-card" href="https://www.chess.com/play/online" target="_blank" rel="noopener" aria-label="Play Chess">
+          <div class="card-icon">♟️</div>
+          <div class="card-body">
+            <span class="card-tag strategy">Strategy</span>
+            <h3 class="card-title">Chess</h3>
+            <p class="card-desc">Outthink your opponent on the board!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Mahjong -->
+        <a class="game-card" href="https://freemahjong.io/" target="_blank" rel="noopener" aria-label="Play Mahjong">
+          <div class="card-icon">🀄</div>
+          <div class="card-body">
+            <span class="card-tag classic">Classic</span>
+            <h3 class="card-title">Mahjong</h3>
+            <p class="card-desc">Match tiles and clear the board!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Blackjack -->
+        <a class="game-card" href="https://www.247blackjack.com/" target="_blank" rel="noopener" aria-label="Play Blackjack">
+          <div class="card-icon">🂡</div>
+          <div class="card-body">
+            <span class="card-tag card-game">Card</span>
+            <h3 class="card-title">Blackjack</h3>
+            <p class="card-desc">Get to 21 without going over!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Bubble Shooter -->
+        <a class="game-card" href="https://www.bubbleshooter.net/" target="_blank" rel="noopener" aria-label="Play Bubble Shooter">
+          <div class="card-icon">🫧</div>
+          <div class="card-body">
+            <span class="card-tag arcade">Arcade</span>
+            <h3 class="card-title">Bubble Shooter</h3>
+            <p class="card-desc">Aim, shoot, and pop matching bubbles!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Crossword -->
+        <a class="game-card" href="https://www.nytimes.com/crosswords/game/mini" target="_blank" rel="noopener" aria-label="Play Crossword">
+          <div class="card-icon">📰</div>
+          <div class="card-body">
+            <span class="card-tag puzzle">Puzzle</span>
+            <h3 class="card-title">Mini Crossword</h3>
+            <p class="card-desc">Solve the daily mini crossword!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+        <!-- Simon Says -->
+        <a class="game-card" href="https://www.freesimon.org/" target="_blank" rel="noopener" aria-label="Play Simon Says">
+          <div class="card-icon">🎵</div>
+          <div class="card-body">
+            <span class="card-tag classic">Classic</span>
+            <h3 class="card-title">Simon Says</h3>
+            <p class="card-desc">Remember the sequence and repeat it!</p>
+          </div>
+          <span class="card-play">Play Now →</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🎮</span>
+        <span class="logo-text">Game<span class="logo-accent">Hub</span></span>
+      </div>
+      <p class="footer-copy">
+        Built for the Software Quality Engineering project &mdash; pure HTML &amp; CSS.
+      </p>
+      <p class="footer-copy">
+        &copy; 2026 GameHub. All game links belong to their respective owners.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
